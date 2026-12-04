@@ -1761,6 +1761,7 @@ Wave 9 introduces 3 new sub-factions of the `Raiders`, `The Disciples`, `The Ope
 [September 2026]: https://modiphius.net/blogs/news/fallout-friday-september-4
 [October 2026]: https://modiphius.net/blogs/news/fallout-friday-october-2
 [November 2026]: https://modiphius.net/blogs/news/fallout-friday-november-6
+[December 2026]: https://modiphius.net/blogs/news/fallout-friday-december-4
 
 [Fallout: Miniatures Reveal - Wave 11: Far Harbour Video](https://www.youtube-nocookie.com/embed/EQTPKDAN_jY)
 
@@ -2236,7 +2237,7 @@ The [RPG Bundle](https://web.archive.org/web/20220725164428/https://www.modiphiu
 | [Issue No. 5 - Raider Base of Your Dreams][Astoundingly Awesome Tales 1-5] | :heavy_check_mark: |                                           |                    |                                   | Only available as bonus in physical book |
 | Issue No. 6 - Into the Abyss                                               |                    | [Buy :pdf:][Astoundingly Awesome Tales 6] | :heavy_check_mark: | August 2024                       |
 | Issue No. 7 - One Last Visit                                               |                    | [Buy :pdf:][Astoundingly Awesome Tales 7] | :heavy_check_mark: | July 2026                         |
-| Issue No. 8 - Governed by the G.O.A.T.                                     |                    | [Buy :pdf:][Astoundingly Awesome Tales 8] | :heavy_check_mark: | November 2026                     |
+| Issue No. 8 - Governed by the G.O.A.T.                                     |                    | [Buy :pdf:][Astoundingly Awesome Tales 8] | :heavy_check_mark: | [December 2026]                   |
 
 [Astoundingly Awesome Tales 1-5]: https://modiphius.net/products/fallout-the-roleplaying-game-astoundingly-awesome-tales-1-4-bonus
 [Astoundingly Awesome Tales 1]: https://modiphius.net/products/fallout-the-roleplaying-game-orange-colored-sky-pdf
@@ -2584,7 +2585,7 @@ The [Battle for Boston Complete Bundle](https://modiphius.net/products/fallout-f
 
 | Item                 | Purchased | Digital                         |     Downloaded     | Released        | Notes |
 | -------------------- | :-------: | ------------------------------- | :----------------: | --------------- | ----- |
-| Legends of Boston    |           | [Free :pdf:][Legends of Boston] | :heavy_check_mark: | November 2026   |
+| Legends of Boston    |           | [Free :pdf:][Legends of Boston] | :heavy_check_mark: | [December 2026] |
 | [Hammer, Lvl 50]     |    :x:    |                                 |                    | [April 2026]    |
 | [Minutemen Officers] |    :x:    |                                 |                    | [February 2026] |
 
@@ -2645,9 +2646,10 @@ The [Battle for Boston Complete Bundle](https://modiphius.net/products/fallout-f
 
 > Video © 2026 [Modiphius](https://www.youtube.com/@Modiphius)
 
-| Item                 |     Purchased      | Digital                             |     Downloaded     | Released     | Notes |
-| -------------------- | :----------------: | ----------------------------------- | :----------------: | ------------ | ----- |
-| [Wasteland Wanderer] | :heavy_check_mark: | [Buy :pdf:][Wasteland Wanderer PDF] | :heavy_check_mark: | [April 2026] |
+| Item                         |     Purchased      | Digital                             |     Downloaded     | Released        | Notes |
+| ---------------------------- | :----------------: | ----------------------------------- | :----------------: | --------------- | ----- |
+| [Wasteland Wanderer]         | :heavy_check_mark: | [Buy :pdf:][Wasteland Wanderer PDF] | :heavy_check_mark: | [April 2026]    |
+| Additional Character Origins |        :x:         |                                     |                    | [December 2026] |
 
 [Wasteland Wanderer]: https://modiphius.net/products/fallout-wasteland-wanderer-a-solo-roleplaying-game
 [Wasteland Wanderer PDF]: https://modiphius.net/products/fallout-wasteland-wanderer-a-solo-roleplaying-game-pdf
@@ -2797,7 +2799,14 @@ The new edition of Fallout: Wasteland Warfare is a `solo first experience`.
 | Item                | Purchased | Digital | Downloaded | Pre-Release                       | Notes |
 | ------------------- | :-------: | ------- | :--------: | --------------------------------- | ----- |
 | Campaign Handbook   |    :x:    |         |            | [Q3 2027][State of the Wasteland] |
-| Unit Reference Book |    :x:    |         |            | [Q1 2027][State of the Wasteland] |
+| Unit Reference Book |    :x:    |         |            | [December 2026]                   |
+
+### Miniatures
+
+| Item       | Purchased | Digital | Downloaded | Pre-Release     | Notes |
+| ---------- | :-------: | ------- | :--------: | --------------- | ----- |
+| Radrats    |    :x:    |         |            | [December 2026] |
+| Radroaches |    :x:    |         |            | [December 2026] |
 
 [Filament]: #
 [eSun ABS+ (Brown)]: printer-filament#esun-abs-brown
