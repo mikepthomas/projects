@@ -35,7 +35,7 @@ const nextConfig = {
      *
      * @see https://nextjs.org/docs/messages/large-page-data
      */
-    largePageDataBytes: 240 * 1024,
+    largePageDataBytes: 256 * 1000,
   },
 
   sassOptions: {
