@@ -4,7 +4,7 @@ title: |
 heading: |
   Fallout: Wasteland Warfare and Fallout Factions
 date: 2025-09-29T22:27:55.601Z
-lastmod: 2026-11-27T11:32:35.379Z
+lastmod: 2026-12-04T14:48:37.401Z
 author: Mike Thomas
 description: |
   3D Printing parts to enhance the game Fallout: Wasteland Warfare and Fallout Factions by Modiphius
@@ -1509,11 +1509,11 @@ Wave 9 introduces 3 new sub-factions of the `Raiders`, `The Disciples`, `The Ope
 
 ### Miniatures
 
-| Item                          | Purchased | Digital | Downloaded | Released                | Notes |
-| ----------------------------- | :-------: | ------- | :--------: | ----------------------- | ----- |
-| [Unaligned: X-01 Power Armor] |    :x:    |         |            | [May 2024][YT May 2024] |
+| Item                                   |     Purchased      | Digital | Downloaded | Released                | Notes |
+| -------------------------------------- | :----------------: | ------- | :--------: | ----------------------- | ----- |
+| [Unaligned: X-01 Advanced Power Armor] | :heavy_check_mark: |         |            | [May 2024][YT May 2024] |
 
-[Unaligned: X-01 Power Armor]: https://modiphius.net/products/fallout-wasteland-warfare-unaligned-x-01-power-armor
+[Unaligned: X-01 Advanced Power Armor]: https://modiphius.net/products/fallout-wasteland-warfare-unaligned-x-01-power-armor
 
 ### Creatures
 
