@@ -4,7 +4,7 @@ title: |
 heading: |
   Fallout: Wasteland Warfare and Fallout Factions
 date: 2025-09-29T22:27:55.601Z
-lastmod: 2026-12-04T14:48:37.401Z
+lastmod: 2026-12-09T16:24:26.719Z
 author: Mike Thomas
 description: |
   3D Printing parts to enhance the game Fallout: Wasteland Warfare and Fallout Factions by Modiphius
@@ -658,9 +658,9 @@ Wave 3 expands on the base game, introducing the `Institute` faction, with new M
 
 ### Miniatures
 
-| Item                           | Purchased | Digital | Downloaded | Released       | Notes |
-| ------------------------------ | :-------: | ------- | :--------: | -------------- | ----- |
-| [Unaligned: T-51 Power Armour] |    :x:    |         |            | September 2020 |
+| Item                           |     Purchased      | Digital | Downloaded | Released       | Notes |
+| ------------------------------ | :----------------: | ------- | :--------: | -------------- | ----- |
+| [Unaligned: T-51 Power Armour] | :heavy_check_mark: |         |            | September 2020 |
 
 [Unaligned: T-51 Power Armour]: https://modiphius.net/products/fallout-wasteland-warfare-unaligned-t-51-power-armour
 

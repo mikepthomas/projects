@@ -2,7 +2,7 @@
 title: Fallout Terrain
 heading: Building up a collection of Terrain for Fallout Wasteland Warfare
 date: 2026-10-15T11:29:24.271Z
-lastmod: 2026-11-09T19:41:46.861Z
+lastmod: 2026-12-09T16:33:03.529Z
 author: Mike Thomas
 description: List of 3rd party and Official Modiphius Terrain for playing Fallout Wasteland Warfare.
 preview: /assets/blog/terrain/terrain-hero.jpg
@@ -117,6 +117,7 @@ The `Robot Work Bench` can be used in the following scenarios:
 | [Ruined Hawking Academy]      | :heavy_check_mark: | [Assembly Guide :pdf:][Ruined Hawking Academy Assembly Guide]      | :heavy_check_mark: |          | [Fallout 3 Roosevelt Academy](https://fallout.wiki/wiki/Roosevelt_Academy)                 |
 | [Ruined Motel]                | :heavy_check_mark: | [Assembly Guide :pdf:][Ruined Motel Assembly Guide]                | :heavy_check_mark: |          | [Fallout New Vegas Novac](https://fallout.wiki/wiki/Novac)                                 |
 | [Subway Entrance]             |        :x:         | [Assembly Guide :pdf:][Subway Entrance Assembly Guide]             |        :x:         |          | [Fallout 3 Metro](https://fallout.wiki/wiki/Metro)                                         |
+| [Tavington Place]             | :heavy_check_mark: | [Assembly Guide :pdf:][Tavington Place Assembly Guide]             | :heavy_check_mark: |          | [Fallout 4 Museum of Freedom](https://fallout.wiki/wiki/Museum_of_Freedom)                 |
 | [The Bread Pitt]              | :heavy_check_mark: | [Assembly Guide :pdf:][The Bread Pitt Assembly Guide]              | :heavy_check_mark: |          | [Fallout 4 Super-Duper Mart](<https://fallout.wiki/wiki/Super-Duper_Mart_(Quincy)>)        |
 
 [Billboard Set]: https://ttcombat.com/products/billboard-set
@@ -133,6 +134,8 @@ The `Robot Work Bench` can be used in the following scenarios:
 [Ruined Hawking Academy Assembly Guide]: https://cdn.shopify.com/s/files/1/0965/1274/files/DCS124_6455601c-130b-4b5e-824c-8d997a16046a.pdf?16865412994630971280
 [Ruined Motel]: https://ttcombat.com/products/ruined-motel
 [Ruined Motel Assembly Guide]: https://cdn.shopify.com/s/files/1/0965/1274/files/DCS142_-_Ruined_Motel_Instructions.pdf
+[Tavington Place]: https://web.archive.org/web/20160918120620/https://ttcombat.com/collections/city-scenics/products/tavington-place
+[Tavington Place Assembly Guide]: https://cdn.shopify.com/s/files/1/0965/1274/files/DCS049-Tavington-Place-Instruction.pdf
 [The Bread Pitt]: https://ttcombat.com/products/bread-pitt
 [The Bread Pitt Assembly Guide]: https://cdn.shopify.com/s/files/1/0965/1274/files/TTPSX-DCS-014_BreadPitt_Instructions.pdf
 [Subway Entrance]: https://ttcombat.com/products/subway-entrance
