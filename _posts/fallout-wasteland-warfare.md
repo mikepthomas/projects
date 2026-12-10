@@ -4,7 +4,7 @@ title: |
 heading: |
   Fallout: Wasteland Warfare and Fallout Factions
 date: 2025-09-29T22:27:55.601Z
-lastmod: 2026-12-09T16:24:26.719Z
+lastmod: 2026-12-10T22:41:08.289Z
 author: Mike Thomas
 description: |
   3D Printing parts to enhance the game Fallout: Wasteland Warfare and Fallout Factions by Modiphius
@@ -2796,18 +2796,22 @@ The new edition of Fallout: Wasteland Warfare is a `solo first experience`.
 
 ### Rules
 
-| Item                | Purchased | Digital | Downloaded | Pre-Release                       | Notes |
-| ------------------- | :-------: | ------- | :--------: | --------------------------------- | ----- |
-| Campaign Handbook   |    :x:    |         |            | [Q3 2027][State of the Wasteland] |
-| Unit Reference Book |    :x:    |         |            | [December 2026]                   |
+| Item                            | Purchased | Digital | Downloaded | Pre-Release                       | Notes |
+| ------------------------------- | :-------: | ------- | :--------: | --------------------------------- | ----- |
+| Campaign Handbook               |    :x:    |         |            | [Q3 2027][State of the Wasteland] |
+| [Unit Reference Expansion Book] |    :x:    |         |            | [Mar 2027][December 2026]         |
+
+[Unit Reference Expansion Book]: https://modiphius.net/products/fallout-wasteland-warfare-2nd-ed-unit-reference
 
 ### Miniatures
 
-| Item       | Purchased | Digital | Downloaded | Pre-Release     | Notes |
-| ---------- | :-------: | ------- | :--------: | --------------- | ----- |
-| Radrats    |    :x:    |         |            | [December 2026] |
-| Radroaches |    :x:    |         |            | [December 2026] |
+| Item          | Purchased | Digital | Downloaded | Pre-Release               | Notes |
+| ------------- | :-------: | ------- | :--------: | ------------------------- | ----- |
+| [Radrat Pack] |    :x:    |         |            | [Mar 2027][December 2026] |
+| [Radroaches]  |    :x:    |         |            | [Mar 2027][December 2026] |
 
+[Radrat Pack]: https://modiphius.net/products/fallout-miniatures-radrat-pack
+[Radroaches]: https://modiphius.net/products/fallout-miniatures-radroaches
 [Filament]: #
 [eSun ABS+ (Brown)]: printer-filament#esun-abs-brown
 [eSun ABS+ (Light Blue)]: printer-filament#esun-abs-light-blue
