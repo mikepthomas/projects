@@ -170,66 +170,79 @@ These parts are to convert to more standard Anet A8 kinematics and are mainly re
 
 ### Bottom Frame
 
-| Item                                                                | Quantity | Material                     |  Time |  Size | Weight |  Cost |      Printed       | Notes                                                                                              |
-| ------------------------------------------------------------------- | -------: | ---------------------------- | ----: | ----: | -----: | ----: | :----------------: | -------------------------------------------------------------------------------------------------- |
-| ~[Bottom_Corner_Plate][AM8 Files]~                                  |      ~4~ | [Ziro PLA (Yellow)]          | 1h05m | 3.15m |  9.40g | £0.17 | :heavy_check_mark: | Not required as replaced with [metal versions](https://www.aliexpress.com/item/4000293781229.html) |
-| ~[Bottom_Tee_Plate][AM8 Files]~                                     |      ~2~ | [Ziro PLA (Yellow)]          | 1h38m | 4.92m | 14.69g | £0.26 | :heavy_check_mark: | Not required as replaced with [metal versions](https://www.aliexpress.com/item/4000293781229.html) |
-| [Z_Corner_Bracket](https://www.thingiverse.com/thing:2577774/files) |        2 | [PrimaValue ABS (Dark Grey)] |       |       |        |       |        :x:         | This is a remix by [mariob92]                                                                      |
+| Item                                                                | Quantity | Material                     |  Time |  Size | Weight |  Cost |      Printed       | Notes                                                       |
+| ------------------------------------------------------------------- | -------: | ---------------------------- | ----: | ----: | -----: | ----: | :----------------: | ----------------------------------------------------------- |
+| ~[Bottom_Corner_Plate][AM8 Files]~                                  |      ~4~ | [Ziro PLA (Yellow)]          | 1h05m | 3.15m |  9.40g | £0.17 | :heavy_check_mark: | Not required as replaced with [Metal Corner Angle Brackets] |
+| ~[Bottom_Tee_Plate][AM8 Files]~                                     |      ~2~ | [Ziro PLA (Yellow)]          | 1h38m | 4.92m | 14.69g | £0.26 | :heavy_check_mark: | Not required as replaced with [Metal Corner Angle Brackets] |
+| [Z_Corner_Bracket](https://www.thingiverse.com/thing:2577774/files) |        2 | [PrimaValue ABS (Dark Grey)] |       |       |        |       |        :x:         | This is a remix by [mariob92]                               |
+
+[Metal Corner Angle Brackets]: https://www.aliexpress.com/item/4000293781229.html
+
+### Top Frame
+
+| Item                                                            | Quantity | Material                     |  Time |  Size | Weight |  Cost |      Printed       | Notes                                       |
+| --------------------------------------------------------------- | -------: | ---------------------------- | ----: | ----: | -----: | ----: | :----------------: | ------------------------------------------- |
+| [back_-_left](https://www.thingiverse.com/thing:2855523/files)  |        1 | [PrimaValue ABS (Dark Grey)] |       |       |        |       |        :x:         | This is a remix by [penkerton]              |
+| [back_-_right](https://www.thingiverse.com/thing:2855523/files) |        1 | [PrimaValue ABS (Dark Grey)] |       |       |        |       |        :x:         | This is a remix by [penkerton]              |
+| [top_-_left](https://www.thingiverse.com/thing:2855523/files)   |        1 | [PrimaValue ABS (Dark Grey)] |       |       |        |       |        :x:         | This is a remix by [penkerton]              |
+| [top_-_right](https://www.thingiverse.com/thing:2855523/files)  |        1 | [PrimaValue ABS (Dark Grey)] |       |       |        |       |        :x:         | This is a remix by [penkerton]              |
+| ~[Top_Corner_plate][AM8 Files]~                                 |      ~2~ | [Ziro PLA (Yellow)]          | 2h05m | 6.52m | 19.45g | £0.35 | :heavy_check_mark: | Will replace with `penkerton` version above |
 
 ### X Axis
 
-| Item                                                          | Quantity | Material                     | Time | Size | Weight | Cost | Printed | Notes                           |
-| ------------------------------------------------------------- | -------: | ---------------------------- | ---: | ---: | -----: | ---: | :-----: | ------------------------------- |
-| [xchain_a](https://www.printables.com/model/165993/files)     |        1 | [PrimaValue ABS (Dark Grey)] |      |      |        |      |   :x:   | This is a remix by [StarGate01] |
-| [xchain_b](https://www.printables.com/model/165993/files)     |        1 | [PrimaValue ABS (Dark Grey)] |      |      |        |      |   :x:   | This is a remix by [StarGate01] |
-| [xchain_clamp](https://www.printables.com/model/165993/files) |        1 | [PrimaValue ABS (Dark Grey)] |      |      |        |      |   :x:   | This is a remix by [StarGate01] |
+| Item                                                             | Quantity | Material                     | Time | Size | Weight | Cost | Printed | Notes                           |
+| ---------------------------------------------------------------- | -------: | ---------------------------- | ---: | ---: | -----: | ---: | :-----: | ------------------------------- |
+| [X_Idler_Left](https://www.thingiverse.com/thing:1919544/files)  |        1 | [Ziro PLA (Yellow)]          |      |      |        |      |   :x:   | This is a remix by [Leo_N]      |
+| [X_Idler_Right](https://www.thingiverse.com/thing:1919544/files) |        1 | [Ziro PLA (Yellow)]          |      |      |        |      |   :x:   | This is a remix by [Leo_N]      |
+| [xchain_a](https://www.printables.com/model/165993/files)        |        1 | [PrimaValue ABS (Dark Grey)] |      |      |        |      |   :x:   | This is a remix by [StarGate01] |
+| [xchain_b](https://www.printables.com/model/165993/files)        |        1 | [PrimaValue ABS (Dark Grey)] |      |      |        |      |   :x:   | This is a remix by [StarGate01] |
+| [xchain_clamp](https://www.printables.com/model/165993/files)    |        1 | [PrimaValue ABS (Dark Grey)] |      |      |        |      |   :x:   | This is a remix by [StarGate01] |
 
 ### Y Axis
 
-| Item                                                                    | Quantity | Material                     |  Time |  Size | Weight |  Cost |      Printed       | Notes                                |
-| ----------------------------------------------------------------------- | -------: | ---------------------------- | ----: | ----: | -----: | ----: | :----------------: | ------------------------------------ |
-| ~[Y_Belt_Block][AM8 Files]~                                             |      ~1~ | [Ziro PLA (Yellow)]          |   47m | 2.31m |  6.89g | £0.12 | :heavy_check_mark: |
-| ~[Y_Belt_Tensioner][AM8 Files]~                                         |      ~1~ | [Ziro PLA (Yellow)]          |   52m | 1.48m |  4.41g | £0.08 | :heavy_check_mark: |
-| [Y_Belt_Block](https://www.thingiverse.com/thing:2342054/files)         |        1 | [PrimaValue ABS (Dark Grey)] |       |       |        |       |        :x:         | This is a remix by [Blocki_Austria]  |
-| [Y_Belt_Tensioner](https://www.thingiverse.com/thing:2342054/files)     |        1 | [PrimaValue ABS (Dark Grey)] |       |       |        |       |        :x:         | This is a remix by [Blocki_Austria]  |
-| ~[Y_Motor_Mount][AM8 Files]~                                            |      ~1~ | [Ziro PLA (Yellow)]          | 2h47m | 8.76m | 26.11g | £0.47 | :heavy_check_mark: |
-| [Y_Motor_Mount](https://www.thingiverse.com/thing:2657605/files)        |        1 | [PrimaValue ABS (Dark Grey)] |       |       |        |       |        :x:         | This is a remix by [GrkMangas]       |
-| ~[Y_Rod_Holder][AM8 Files]~                                             |      ~3~ | [Ziro PLA (Yellow)]          |   51m | 2.49m |  7.44g | £0.13 | :heavy_check_mark: |
-| ~[Y_Rod_Holder_With_End-Stop][AM8 Files]~                               |      ~1~ | [Ziro PLA (Yellow)]          | 1h12m | 3.57m | 10.65g | £0.19 | :heavy_check_mark: |
-| [Z_Shaft_Clamp_EDH_V2](https://www.thingiverse.com/thing:1812784/files) |        4 | [PrimaValue ABS (Dark Grey)] |       |       |        |       |        :x:         | This is a Hypercube part by [3DHEIJ] |
-| [ychain_a](https://www.printables.com/model/165993/files)               |        1 | [PrimaValue ABS (Dark Grey)] |       |       |        |       |        :x:         | This is a remix by [StarGate01]      |
-| [ychain_b](https://www.printables.com/model/165993/files)               |        1 | [PrimaValue ABS (Dark Grey)] |       |       |        |       |        :x:         | This is a remix by [StarGate01]      |
+| Item                                                                    | Quantity | Material                     |  Time |  Size | Weight |  Cost |      Printed       | Notes                                            |
+| ----------------------------------------------------------------------- | -------: | ---------------------------- | ----: | ----: | -----: | ----: | :----------------: | ------------------------------------------------ |
+| ~[Y_Belt_Block][AM8 Files]~                                             |      ~1~ | [Ziro PLA (Yellow)]          |   47m | 2.31m |  6.89g | £0.12 | :heavy_check_mark: | Will replace with `Blocki_Austria` version below |
+| [Y_Belt_Block](https://www.thingiverse.com/thing:2342054/files)         |        1 | [PrimaValue ABS (Dark Grey)] |       |       |        |       |        :x:         | This is a remix by [Blocki_Austria]              |
+| ~[Y_Belt_Tensioner][AM8 Files]~                                         |      ~1~ | [Ziro PLA (Yellow)]          |   52m | 1.48m |  4.41g | £0.08 | :heavy_check_mark: | Will replace with `Blocki_Austria` version below |
+| [Y_Belt_Tensioner](https://www.thingiverse.com/thing:2342054/files)     |        1 | [PrimaValue ABS (Dark Grey)] |       |       |        |       |        :x:         | This is a remix by [Blocki_Austria]              |
+| ~[Y_Motor_Mount][AM8 Files]~                                            |      ~1~ | [Ziro PLA (Yellow)]          | 2h47m | 8.76m | 26.11g | £0.47 | :heavy_check_mark: | Will replace with `GrkMangas` version below      |
+| [Y_Motor_Mount](https://www.thingiverse.com/thing:2657605/files)        |        1 | [PrimaValue ABS (Dark Grey)] |       |       |        |       |        :x:         | This is a remix by [GrkMangas]                   |
+| ~[Y_Rod_Holder][AM8 Files]~                                             |      ~3~ | [Ziro PLA (Yellow)]          |   51m | 2.49m |  7.44g | £0.13 | :heavy_check_mark: | Will replace with `3DHEIJ` version below         |
+| ~[Y_Rod_Holder_With_End-Stop][AM8 Files]~                               |      ~1~ | [Ziro PLA (Yellow)]          | 1h12m | 3.57m | 10.65g | £0.19 | :heavy_check_mark: | Will replace with `3DHEIJ` version below         |
+| [Z_Shaft_Clamp_EDH_V2](https://www.thingiverse.com/thing:1812784/files) |        4 | [PrimaValue ABS (Dark Grey)] |       |       |        |       |        :x:         | This is a Hypercube part by [3DHEIJ]             |
+| [ychain_a](https://www.printables.com/model/165993/files)               |        1 | [PrimaValue ABS (Dark Grey)] |       |       |        |       |        :x:         | This is a remix by [StarGate01]                  |
+| [ychain_b](https://www.printables.com/model/165993/files)               |        1 | [PrimaValue ABS (Dark Grey)] |       |       |        |       |        :x:         | This is a remix by [StarGate01]                  |
 
 ### Z Axis
 
-| Item                                                                               | Quantity | Material                     |  Time |   Size | Weight |  Cost |      Printed       | Notes                           |
-| ---------------------------------------------------------------------------------- | -------: | ---------------------------- | ----: | -----: | -----: | ----: | :----------------: | ------------------------------- |
-| [Top_Corner_plate][AM8 Files]                                                      |        2 | [Ziro PLA (Yellow)]          | 2h05m |  6.52m | 19.45g | £0.35 | :heavy_check_mark: |
-| ~[Z_Endstop][AM8 Files]~                                                           |      ~1~ | [Ziro PLA (Yellow)]          |   41m |  1.64m |  4.88g | £0.09 | :heavy_check_mark: |
-| ~[Z_Motor_Mount_Left][AM8 Files]~                                                  |      ~1~ | [Ziro PLA (Yellow)]          | 3h48m | 13.50m | 40.28g | £0.72 | :heavy_check_mark: |
-| ~[Z_Motor_Mount_Right][AM8 Files]~                                                 |      ~1~ | [Ziro PLA (Yellow)]          | 3h49m | 13.50m | 40.25g | £0.72 | :heavy_check_mark: |
-| [Z_Motor_Mount_Left](https://www.thingiverse.com/thing:2984668/files)              |        1 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [xXChrissXx] |
-| [Z_Motor_Mount_Right](https://www.thingiverse.com/thing:2984668/files)             |        1 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [xXChrissXx] |
-| ~[Z_Rod_Holder_Left][AM8 Files]~                                                   |      ~1~ | [Ziro PLA (Yellow)]          | 2h05m |  6.54m | 19.49g | £0.35 | :heavy_check_mark: |
-| ~[Z_Rod_Holder_Right][AM8 Files]~                                                  |      ~1~ | [Ziro PLA (Yellow)]          | 2h04m |  6.52m | 19.43g | £0.35 | :heavy_check_mark: |
-| [Z_Rod_Holder_with_Bearing_Left](https://www.thingiverse.com/thing:2657605/files)  |        1 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [GrkMangas]  |
-| [Z_Rod_Holder_with_Bearing_Right](https://www.thingiverse.com/thing:2657605/files) |        1 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [GrkMangas]  |
+| Item                                                                               | Quantity | Material                     |  Time |   Size | Weight |  Cost |      Printed       | Notes                                        |
+| ---------------------------------------------------------------------------------- | -------: | ---------------------------- | ----: | -----: | -----: | ----: | :----------------: | -------------------------------------------- |
+| ~[Z_Endstop][AM8 Files]~                                                           |      ~1~ | [Ziro PLA (Yellow)]          |   41m |  1.64m |  4.88g | £0.09 | :heavy_check_mark: | Not required when using BLTouch              |
+| ~[Z_Motor_Mount_Left][AM8 Files]~                                                  |      ~1~ | [Ziro PLA (Yellow)]          | 3h48m | 13.50m | 40.28g | £0.72 | :heavy_check_mark: | Will replace with `xXChrissXx` version below |
+| [Z_Motor_Mount_Left](https://www.thingiverse.com/thing:2984668/files)              |        1 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [xXChrissXx]              |
+| ~[Z_Motor_Mount_Right][AM8 Files]~                                                 |      ~1~ | [Ziro PLA (Yellow)]          | 3h49m | 13.50m | 40.25g | £0.72 | :heavy_check_mark: | Will replace with `xXChrissXx` version below |
+| [Z_Motor_Mount_Right](https://www.thingiverse.com/thing:2984668/files)             |        1 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [xXChrissXx]              |
+| ~[Z_Rod_Holder_Left][AM8 Files]~                                                   |      ~1~ | [Ziro PLA (Yellow)]          | 2h05m |  6.54m | 19.49g | £0.35 | :heavy_check_mark: | Will replace with `GrkMangas` version below  |
+| ~[Z_Rod_Holder_Right][AM8 Files]~                                                  |      ~1~ | [Ziro PLA (Yellow)]          | 2h04m |  6.52m | 19.43g | £0.35 | :heavy_check_mark: | Will replace with `GrkMangas` version below  |
+| [Z_Rod_Holder_with_Bearing_Left](https://www.thingiverse.com/thing:2657605/files)  |        1 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [GrkMangas]               |
+| [Z_Rod_Holder_with_Bearing_Right](https://www.thingiverse.com/thing:2657605/files) |        1 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [GrkMangas]               |
 
 ### Electronics Housing
 
-These are for the original Anet A8 Mainboard.
+These are for the original Anet A8 Power Supply and Mainboard.
 
-| Item                                                                   | Quantity | Material                     |  Time |   Size | Weight |  Cost |      Printed       | Notes                              |
-| ---------------------------------------------------------------------- | -------: | ---------------------------- | ----: | -----: | -----: | ----: | :----------------: | ---------------------------------- |
-| ~[Anet_Board_Mount__With_Fan][AM8 Files]~                              |      ~1~ | [Ziro PLA (Yellow)]          |       |        |        |       |        :x:         |
-| ~[Anet_Board_Mount_No_Fan][AM8 Files]~                                 |      ~1~ | [Ziro PLA (Yellow)]          | 2h40m |  8.93m | 26.63g | £0.48 | :heavy_check_mark: |
-| [Dual_Mosfet_Holder](https://www.thingiverse.com/thing:4635678/files)  |        1 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [CAVE_news]     |
-| [Main_Board](https://www.thingiverse.com/thing:2406117/files)          |        1 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [zadthebad]     |
-| [Main_Board_Cover](https://www.thingiverse.com/thing:2861394/files)    |        1 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [AngelKing86]   |
-| [Main_Board_FanGrill](https://www.thingiverse.com/thing:2861394/files) |        1 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [AngelKing86]   |
-| [Mosfet_Board_cover](https://www.thingiverse.com/thing:2406117/files)  |        2 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [zadthebad]     |
+| Item                                                                   | Quantity | Material                     |  Time |   Size | Weight |  Cost |      Printed       | Notes                                               |
+| ---------------------------------------------------------------------- | -------: | ---------------------------- | ----: | -----: | -----: | ----: | :----------------: | --------------------------------------------------- |
+| ~[Anet_Board_Mount__With_Fan][AM8 Files]~                              |      ~1~ | [Ziro PLA (Yellow)]          |       |        |        |       |        :x:         | Not required, printing No Fan version               |
+| ~[Anet_Board_Mount_No_Fan][AM8 Files]~                                 |      ~1~ | [Ziro PLA (Yellow)]          | 2h40m |  8.93m | 26.63g | £0.48 | :heavy_check_mark: | Will replace with matching electronics mounts below |
+| [Dual_Mosfet_Holder](https://www.thingiverse.com/thing:4635678/files)  |        1 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [CAVE_news]                      |
+| [Main_Board](https://www.thingiverse.com/thing:2406117/files)          |        1 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [zadthebad]                      |
+| [Main_Board_Cover](https://www.thingiverse.com/thing:2861394/files)    |        1 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [AngelKing86]                    |
+| [Main_Board_FanGrill](https://www.thingiverse.com/thing:2861394/files) |        1 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [AngelKing86]                    |
+| [Mosfet_Board_cover](https://www.thingiverse.com/thing:2406117/files)  |        2 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [zadthebad]                      |
 | [PSU_Mount][AM8 Files]                                                 |        1 | [Ziro PLA (Yellow)]          | 5h09m | 17.68m | 52.73g | £0.95 | :heavy_check_mark: |
-| [Raspberry_Pi_Holder](https://www.thingiverse.com/thing:2901269/files) |        1 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [nowkillkennys] |
+| [Raspberry_Pi_Holder](https://www.thingiverse.com/thing:2901269/files) |        1 | [PrimaValue ABS (Dark Grey)] |       |        |        |       |        :x:         | This is a remix by [nowkillkennys]                  |
 
 These are for upgraded PSU and SKR 1.4 Mainboard
 
@@ -250,22 +263,22 @@ These are for the original screen from an Anet A8.
 
 These are for the upgraded screen from an Anet A6.
 
-| Item                                                               | Quantity | Material                     | Time | Size | Weight | Cost | Printed | Notes                                      |
-| ------------------------------------------------------------------ | -------: | ---------------------------- | ---: | ---: | -----: | ---: | :-----: | ------------------------------------------ |
-| [LCD_Base_Left](https://www.thingiverse.com/thing:3116968/files)   |        1 | [PrimaValue ABS (Dark Grey)] |      |      |        |      |   :x:   | This is a remix by [bcreigh]               |
-| [LCD_Base_Right](https://www.thingiverse.com/thing:3116968/files)  |        1 | [PrimaValue ABS (Dark Grey)] |      |      |        |      |   :x:   | This is a remix by [bcreigh]               |
-| [LCD_Cover_Back](https://www.thingiverse.com/thing:4943812/files)  |        1 | [PrimaValue ABS (Dark Grey)] |      |      |        |      |   :x:   | This is a remix by [eat_sleep_make_repeat] |
-| [LCD_Cover_Front](https://www.thingiverse.com/thing:4943812/files) |        1 | [PrimaValue ABS (Dark Grey)] |      |      |        |      |   :x:   | This is a remix by [eat_sleep_make_repeat] |
-| [LCD_Cover_SD](https://www.thingiverse.com/thing:4943812/files)    |        1 | [PrimaValue ABS (Dark Grey)] |      |      |        |      |   :x:   | This is a remix by [eat_sleep_make_repeat] |
-| [LCD_Cover_USB](https://www.thingiverse.com/thing:4943812/files)   |        1 | [PrimaValue ABS (Dark Grey)] |      |      |        |      |   :x:   | This is a remix by [eat_sleep_make_repeat] |
+| Item                                                               | Quantity | Material            | Time | Size | Weight | Cost | Printed | Notes                                      |
+| ------------------------------------------------------------------ | -------: | ------------------- | ---: | ---: | -----: | ---: | :-----: | ------------------------------------------ |
+| [LCD_Base_Left](https://www.thingiverse.com/thing:3116968/files)   |        1 | [Ziro PLA (Yellow)] |      |      |        |      |   :x:   | This is a remix by [bcreigh]               |
+| [LCD_Base_Right](https://www.thingiverse.com/thing:3116968/files)  |        1 | [Ziro PLA (Yellow)] |      |      |        |      |   :x:   | This is a remix by [bcreigh]               |
+| [LCD_Cover_Back](https://www.thingiverse.com/thing:4943812/files)  |        1 | [Ziro PLA (Yellow)] |      |      |        |      |   :x:   | This is a remix by [eat_sleep_make_repeat] |
+| [LCD_Cover_Front](https://www.thingiverse.com/thing:4943812/files) |        1 | [Ziro PLA (Yellow)] |      |      |        |      |   :x:   | This is a remix by [eat_sleep_make_repeat] |
+| [LCD_Cover_SD](https://www.thingiverse.com/thing:4943812/files)    |        1 | [Ziro PLA (Yellow)] |      |      |        |      |   :x:   | This is a remix by [eat_sleep_make_repeat] |
+| [LCD_Cover_USB](https://www.thingiverse.com/thing:4943812/files)   |        1 | [Ziro PLA (Yellow)] |      |      |        |      |   :x:   | This is a remix by [eat_sleep_make_repeat] |
 
 These are for a 12864 Full Graphic Smart Display.
 
-| Item                                                                        | Quantity | Material                                                    | Time | Size | Weight | Cost | Printed | Notes                         |
-| --------------------------------------------------------------------------- | -------: | ----------------------------------------------------------- | ---: | ---: | -----: | ---: | :-----: | ----------------------------- |
-| [Side_Mount_Back_Plate_V6](https://www.thingiverse.com/thing:4230727/files) |        1 | [PrimaValue ABS (Dark Grey)]                                |      |      |        |      |   :x:   | This is a remix by [Jsschlat] |
-| [Side_Mount_Body_V6](https://www.thingiverse.com/thing:4230727/files)       |        1 | [PrimaValue ABS (Dark Grey)]                                |      |      |        |      |   :x:   | This is a remix by [Jsschlat] |
-| [Side_Mount_Button_V5](https://www.thingiverse.com/thing:4230727/files)     |        1 | [PrimaValue ABS (Red)](printer-filament#primavalue-abs-red) |      |      |        |      |   :x:   | This is a remix by [Jsschlat] |
+| Item                                                                        | Quantity | Material                     | Time | Size | Weight | Cost | Printed | Notes                         |
+| --------------------------------------------------------------------------- | -------: | ---------------------------- | ---: | ---: | -----: | ---: | :-----: | ----------------------------- |
+| [Side_Mount_Back_Plate_V6](https://www.thingiverse.com/thing:4230727/files) |        1 | [PrimaValue ABS (Dark Grey)] |      |      |        |      |   :x:   | This is a remix by [Jsschlat] |
+| [Side_Mount_Body_V6](https://www.thingiverse.com/thing:4230727/files)       |        1 | [PrimaValue ABS (Dark Grey)] |      |      |        |      |   :x:   | This is a remix by [Jsschlat] |
+| [Side_Mount_Button_V5](https://www.thingiverse.com/thing:4230727/files)     |        1 | [PrimaValue PLA (Red)]       |      |      |        |      |   :x:   | This is a remix by [Jsschlat] |
 
 ### Extras
 
@@ -357,6 +370,7 @@ I will probably skip printing the TPU feet and use [right angle M6 threaded hole
 [eSun ABS+ (Black)]: printer-filament#esun-abs-black
 [eSun ABS+ (Blue)]: printer-filament#esun-abs-blue
 [PrimaValue ABS (Dark Grey)]: printer-filament#primavalue-abs-dark-grey
+[PrimaValue PLA (Red)]: printer-filament#primavalue-pla-red
 [Ziro TPU (Black)]: printer-filament#ziro-tpu-black
 [Ziro PLA (Yellow)]: printer-filament#ziro-pla-yellow
 [Printables]: #
@@ -377,8 +391,10 @@ I will probably skip printing the TPU feet and use [right angle M6 threaded hole
 [jaseatwey]: https://www.thingiverse.com/jaseatwey
 [Jsschlat]: https://www.thingiverse.com/Jsschlat
 [kayOs]: https://www.thingiverse.com/kayOs
+[Leo_N]: https://www.thingiverse.com/Leo_N
 [mariob92]: https://www.thingiverse.com/mariob92
 [nowkillkennys]: https://www.thingiverse.com/nowkillkennys
+[penkerton]: https://www.thingiverse.com/penkerton
 [thorinair]: https://www.thingiverse.com/thorinair
 [xXChrissXx]: https://www.thingiverse.com/xXChrissXx
 [zadthebad]: https://www.thingiverse.com/zadthebad
