@@ -4,7 +4,7 @@ title: |
 heading: |
   Fallout: Wasteland Warfare and Fallout Factions
 date: 2025-09-29T22:27:55.601Z
-lastmod: 2026-12-10T22:41:08.289Z
+lastmod: 2026-12-15T13:54:05.573Z
 author: Mike Thomas
 description: |
   3D Printing parts to enhance the game Fallout: Wasteland Warfare and Fallout Factions by Modiphius
@@ -2618,6 +2618,19 @@ The [Battle for Boston Complete Bundle](https://modiphius.net/products/fallout-f
 | ┕ NCR: Core Box (Plastic)             |    :x:    |         |            | [No date set][State of the Wasteland] |
 
 ## Miniatures
+
+### Wasteland Survival Guide
+
+[A new monthly digital magazine](https://modiphius.net/pages/falloutwsg), packed with tons of bonus content for your Fallout miniatures games.
+
+| Date          | Blog                                           |
+| ------------- | ---------------------------------------------- |
+| December 2026 | [Wasteland Survival Guide: Issue #1][Issue #1] |
+
+[Wasteland Survival Guide]: #
+[Issue #1]: https://files-elfsight-com.nyc3.digitaloceanspaces.com/d528e56f-0708-46dc-b0f6-17ea4ecf8183/dceca397-99f5-414d-b466-69ce77c7a4d6/FM_Wasteland-Survival-Guide_Month-1_009c.pdf
+
+### Items
 
 | Item                                      |     Purchased      | Digital                                                     |     Downloaded     | Released         | Notes                                     |
 | ----------------------------------------- | :----------------: | ----------------------------------------------------------- | :----------------: | ---------------- | ----------------------------------------- |
