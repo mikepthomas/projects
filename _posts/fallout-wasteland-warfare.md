@@ -4,7 +4,7 @@ title: |
 heading: |
   Fallout: Wasteland Warfare and Fallout Factions
 date: 2025-09-29T22:27:55.601Z
-lastmod: 2026-12-15T13:54:05.573Z
+lastmod: 2026-12-17T12:31:03.151Z
 author: Mike Thomas
 description: |
   3D Printing parts to enhance the game Fallout: Wasteland Warfare and Fallout Factions by Modiphius
@@ -2659,11 +2659,12 @@ The [Battle for Boston Complete Bundle](https://modiphius.net/products/fallout-f
 
 > Video © 2026 [Modiphius](https://www.youtube.com/@Modiphius)
 
-| Item                         |     Purchased      | Digital                             |     Downloaded     | Released        | Notes |
-| ---------------------------- | :----------------: | ----------------------------------- | :----------------: | --------------- | ----- |
-| [Wasteland Wanderer]         | :heavy_check_mark: | [Buy :pdf:][Wasteland Wanderer PDF] | :heavy_check_mark: | [April 2026]    |
-| Additional Character Origins |        :x:         |                                     |                    | [December 2026] |
+| Item                         |     Purchased      | Digital                                       |     Downloaded     | Released        | Notes |
+| ---------------------------- | :----------------: | --------------------------------------------- | :----------------: | --------------- | ----- |
+| [Wasteland Wanderer]         | :heavy_check_mark: | [Buy :pdf:][Wasteland Wanderer PDF]           | :heavy_check_mark: | [April 2026]    |
+| Additional Character Origins |                    | [Buy :pdf:][Additional Character Origins PDF] |        :x:         | [December 2026] |
 
+[Additional Character Origins PDF]: https://modiphius.net/products/fallout-wasteland-wanderer-additional-character-origins-pdf
 [Wasteland Wanderer]: https://modiphius.net/products/fallout-wasteland-wanderer-a-solo-roleplaying-game
 [Wasteland Wanderer PDF]: https://modiphius.net/products/fallout-wasteland-wanderer-a-solo-roleplaying-game-pdf
 
