@@ -273,13 +273,13 @@ I received this filament for the cost of shipping using the [Polymaker Coupon](h
 | :----------------------------------------------------------: | ---------------------------- | -------- | ------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | -------: | ------------: | ---------------------------------------------------------------------------------------------------- |
 | ![#EBECED {20x20}](https://placehold.co/1/EBECED/EBECED.png) | 215 (1st Layer) 205 (Others) | 55       | [3dfilamentprofiles.com](https://3dfilamentprofiles.com/filament/details/23245) | [PrusaSlicer](https://wiki.polymaker.com/polymaker-products/printer-profiles/legacy-profiles-by-material/pla#prusa-1) | [3D Prima](https://www.3dprima.co.uk/polymaker/polymaker-polylite-pla-pro-white-1-75mm-1kg-10242) |    £3.96 |             1 | [Datasheet](https://cdn.shopify.com/s/files/1/0548/7299/7945/files/Polylite_PLA_Pro_TDS_EN_V5.4.pdf) |
 
-### PolyTerra Matte PLA (Teal)
+### Panchroma Matte PLA (Teal)
 
-This filament was brought to print a protective case, wall mount and plates for [my pi-top [4]](https://www.thingiverse.com/pi-top/designs).
+This filament was formerly called PolyTerra and was brought to print a protective case, wall mount and plates for [my pi-top [4]](https://www.thingiverse.com/pi-top/designs).
 
-|                            Color                             | Hotend Temp                  | Bed Temp | Filament Profile                                                               | Slicer Profile                                                                                                      | Purchased From                                   | Avg Cost | KGs Purchased | Notes |
-| :----------------------------------------------------------: | ---------------------------- | -------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ | -------: | ------------: | ----- |
-| ![#5FC7CF {20x20}](https://placehold.co/1/5FC7CF/5FC7CF.png) | 215 (1st Layer) 205 (Others) | 55       | [3dfilamentprofiles.com](https://3dfilamentprofiles.com/filament/details/5368) | [PrusaSlicer](https://wiki.polymaker.com/polymaker-products/printer-profiles/legacy-profiles-by-material/pla#prusa) | [Amazon](https://www.amazon.co.uk/dp/B08QMCNWMW) |   £21.94 |             1 |
+|                            Color                             | Hotend Temp                  | Bed Temp | Filament Profile                                                               | Slicer Profile                                                                                                      | Purchased From                                   | Avg Cost | KGs Purchased | Notes                                                                                    |
+| :----------------------------------------------------------: | ---------------------------- | -------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ | -------: | ------------: | ---------------------------------------------------------------------------------------- |
+| ![#61BCC3 {20x20}](https://placehold.co/1/61BCC3/61BCC3.png) | 215 (1st Layer) 205 (Others) | 55       | [3dfilamentprofiles.com](https://3dfilamentprofiles.com/filament/details/5368) | [PrusaSlicer](https://wiki.polymaker.com/polymaker-products/printer-profiles/legacy-profiles-by-material/pla#prusa) | [Amazon](https://www.amazon.co.uk/dp/B08QMCNWMW) |   £21.94 |             1 | [Datasheet](https://cdn.shopify.com/s/files/1/0548/7299/7945/files/TDS_PANCHROMA_V2.pdf) |
 
 ## ASA
 
@@ -287,7 +287,7 @@ I usually print Polymaker ASA with a hotend temperature of 255°C and a bed temp
 
 ### Polymaker Galaxy ASA (Galaxy Black)
 
-I received this filament from a giveaway on [3D Printing Nerd's Massive Holiday Livestream 2026!](https://www.youtube.com/watch?v=NMvJ25rnIzk).
+I received this filament from a giveaway on [3D Printing Nerd's Massive Holiday Livestream 2026!](https://www.youtube.com/watch?v=NMvJ25rnIzk)
 
 |                            Color                             | Hotend Temp | Bed Temp | Filament Profile                                                               | Slicer Profile                                                                                                            | Purchased From                                                                                     | Avg Cost | KGs Purchased | Notes                                                                                            |
 | :----------------------------------------------------------: | ----------- | -------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------: | ------------: | ------------------------------------------------------------------------------------------------ |
@@ -295,7 +295,7 @@ I received this filament from a giveaway on [3D Printing Nerd's Massive Holiday 
 
 ### Polymaker Galaxy ASA (Galaxy Blue)
 
-I received this filament from a giveaway on [3D Printing Nerd's Massive Holiday Livestream 2026!](https://www.youtube.com/watch?v=NMvJ25rnIzk).
+I received this filament from a giveaway on [3D Printing Nerd's Massive Holiday Livestream 2026!](https://www.youtube.com/watch?v=NMvJ25rnIzk)
 
 |                            Color                             | Hotend Temp | Bed Temp | Filament Profile                                                               | Slicer Profile                                                                                                            | Purchased From                                                                                     | Avg Cost | KGs Purchased | Notes                                                                                            |
 | :----------------------------------------------------------: | ----------- | -------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------: | ------------: | ------------------------------------------------------------------------------------------------ |
