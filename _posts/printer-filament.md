@@ -245,6 +245,26 @@ This filament will be used to print the accent parts for the [Voron 0.2][Voron 0
 
 # Polymaker
 
+## ASA
+
+I usually print Polymaker ASA with a hotend temperature of 255°C and a bed temperature of 100°C.
+
+### Polymaker Galaxy ASA (Galaxy Black)
+
+I received this filament from a giveaway on [3D Printing Nerd's Massive Holiday Livestream 2026!](https://www.youtube.com/watch?v=NMvJ25rnIzk)
+
+|                            Color                             | Hotend Temp | Bed Temp | Filament Profile                                                               | Slicer Profile                                                                                                            | Purchased From                                                                                     | Avg Cost | KGs Purchased | Notes                                                                                            |
+| :----------------------------------------------------------: | ----------- | -------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------: | ------------: | ------------------------------------------------------------------------------------------------ |
+| ![#212721 {20x20}](https://placehold.co/1/212721/212721.png) | 255         | 100      | [3dfilamentprofiles.com](https://3dfilamentprofiles.com/filament/details/5316) | [PrusaSlicer](https://wiki.polymaker.com/polymaker-products/printer-profiles/legacy-profiles-by-material/abs-asa#prusa-1) | [Polymaker](https://shop.polymaker.com/en-gb/products/polymaker-galaxy-asa?variant=41590533488697) |    £0.00 |             1 | [Datasheet](https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_ASA_TDS_EN_V5.4.pdf) |
+
+### Polymaker Galaxy ASA (Galaxy Blue)
+
+I received this filament from a giveaway on [3D Printing Nerd's Massive Holiday Livestream 2026!](https://www.youtube.com/watch?v=NMvJ25rnIzk)
+
+|                            Color                             | Hotend Temp | Bed Temp | Filament Profile                                                               | Slicer Profile                                                                                                            | Purchased From                                                                                     | Avg Cost | KGs Purchased | Notes                                                                                            |
+| :----------------------------------------------------------: | ----------- | -------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------: | ------------: | ------------------------------------------------------------------------------------------------ |
+| ![#012C61 {20x20}](https://placehold.co/1/012C61/012C61.png) | 255         | 100      | [3dfilamentprofiles.com](https://3dfilamentprofiles.com/filament/details/6219) | [PrusaSlicer](https://wiki.polymaker.com/polymaker-products/printer-profiles/legacy-profiles-by-material/abs-asa#prusa-1) | [Polymaker](https://shop.polymaker.com/en-gb/products/polymaker-galaxy-asa?variant=41212531081273) |    £0.00 |             1 | [Datasheet](https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_ASA_TDS_EN_V5.4.pdf) |
+
 ## PLA
 
 I usually print Polmaker PLA with a hotend temperature of 205-215°C and a bed temperature of 55°C.
@@ -280,26 +300,6 @@ This filament was formerly called PolyTerra and was brought to print a protectiv
 |                            Color                             | Hotend Temp                  | Bed Temp | Filament Profile                                                               | Slicer Profile                                                                                                      | Purchased From                                   | Avg Cost | KGs Purchased | Notes                                                                                    |
 | :----------------------------------------------------------: | ---------------------------- | -------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ | -------: | ------------: | ---------------------------------------------------------------------------------------- |
 | ![#61BCC3 {20x20}](https://placehold.co/1/61BCC3/61BCC3.png) | 215 (1st Layer) 205 (Others) | 55       | [3dfilamentprofiles.com](https://3dfilamentprofiles.com/filament/details/5368) | [PrusaSlicer](https://wiki.polymaker.com/polymaker-products/printer-profiles/legacy-profiles-by-material/pla#prusa) | [Amazon](https://www.amazon.co.uk/dp/B08QMCNWMW) |   £21.94 |             1 | [Datasheet](https://cdn.shopify.com/s/files/1/0548/7299/7945/files/TDS_PANCHROMA_V2.pdf) |
-
-## ASA
-
-I usually print Polymaker ASA with a hotend temperature of 255°C and a bed temperature of 100°C.
-
-### Polymaker Galaxy ASA (Galaxy Black)
-
-I received this filament from a giveaway on [3D Printing Nerd's Massive Holiday Livestream 2026!](https://www.youtube.com/watch?v=NMvJ25rnIzk)
-
-|                            Color                             | Hotend Temp | Bed Temp | Filament Profile                                                               | Slicer Profile                                                                                                            | Purchased From                                                                                     | Avg Cost | KGs Purchased | Notes                                                                                            |
-| :----------------------------------------------------------: | ----------- | -------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------: | ------------: | ------------------------------------------------------------------------------------------------ |
-| ![#212721 {20x20}](https://placehold.co/1/212721/212721.png) | 255         | 100      | [3dfilamentprofiles.com](https://3dfilamentprofiles.com/filament/details/5316) | [PrusaSlicer](https://wiki.polymaker.com/polymaker-products/printer-profiles/legacy-profiles-by-material/abs-asa#prusa-1) | [Polymaker](https://shop.polymaker.com/en-gb/products/polymaker-galaxy-asa?variant=41590533488697) |    £0.00 |             1 | [Datasheet](https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_ASA_TDS_EN_V5.4.pdf) |
-
-### Polymaker Galaxy ASA (Galaxy Blue)
-
-I received this filament from a giveaway on [3D Printing Nerd's Massive Holiday Livestream 2026!](https://www.youtube.com/watch?v=NMvJ25rnIzk)
-
-|                            Color                             | Hotend Temp | Bed Temp | Filament Profile                                                               | Slicer Profile                                                                                                            | Purchased From                                                                                     | Avg Cost | KGs Purchased | Notes                                                                                            |
-| :----------------------------------------------------------: | ----------- | -------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | -------: | ------------: | ------------------------------------------------------------------------------------------------ |
-| ![#012C61 {20x20}](https://placehold.co/1/012C61/012C61.png) | 255         | 100      | [3dfilamentprofiles.com](https://3dfilamentprofiles.com/filament/details/6219) | [PrusaSlicer](https://wiki.polymaker.com/polymaker-products/printer-profiles/legacy-profiles-by-material/abs-asa#prusa-1) | [Polymaker](https://shop.polymaker.com/en-gb/products/polymaker-galaxy-asa?variant=41212531081273) |    £0.00 |             1 | [Datasheet](https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_ASA_TDS_EN_V5.4.pdf) |
 
 # Prima Creator
 
