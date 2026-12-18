@@ -4,7 +4,7 @@ title: |
 heading: |
   Fallout: Wasteland Warfare and Fallout Factions
 date: 2025-09-29T22:27:55.601Z
-lastmod: 2026-12-17T12:31:03.151Z
+lastmod: 2026-12-18T19:24:46.188Z
 author: Mike Thomas
 description: |
   3D Printing parts to enhance the game Fallout: Wasteland Warfare and Fallout Factions by Modiphius
@@ -2395,24 +2395,18 @@ The [RPG Bundle](https://web.archive.org/web/20220725164428/https://www.modiphiu
 
 ## Rules
 
-| Item                                   |     Purchased      | Digital                                              |     Downloaded     | Released        | Notes |
-| -------------------------------------- | :----------------: | ---------------------------------------------------- | :----------------: | --------------- | ----- |
-| [Rulebook]                             | :heavy_check_mark: | [Buy :pdf:][Rulebook PDF]                            | :heavy_check_mark: | [March 2025]    |
-| ┕ [King of the Park]                   | :heavy_check_mark: |                                                      |                    |                 | Promo |
-| [Crew Folio]                           | :heavy_check_mark: | [Buy :pdf:][Crew Folio PDF]                          | :heavy_check_mark: | [January 2026]  |
-| ┕ [Rogue Knight]                       | :heavy_check_mark: |                                                      |                    | [May 2026]      | Promo |
-| Reach Campaigns For Boston Crews       |                    | [Free :pdf:][Reach Campaigns For Boston Crews]       | :heavy_check_mark: | [November 2026] |
-| Reach Campaign Crew Roster Game Sheet  |                    | [Free :pdf:][Reach Campaign Crew Roster Game Sheet]  | :heavy_check_mark: | March 2026      |
-| Reach Campaign Crew Roster Story Sheet |                    | [Free :pdf:][Reach Campaign Crew Roster Story Sheet] | :heavy_check_mark: | March 2026      |
+| Item                 |     Purchased      | Digital                     |     Downloaded     | Released       | Notes |
+| -------------------- | :----------------: | --------------------------- | :----------------: | -------------- | ----- |
+| [Rulebook]           | :heavy_check_mark: | [Buy :pdf:][Rulebook PDF]   | :heavy_check_mark: | [March 2025]   |
+| ┕ [King of the Park] | :heavy_check_mark: |                             |                    |                | Promo |
+| [Crew Folio]         | :heavy_check_mark: | [Buy :pdf:][Crew Folio PDF] | :heavy_check_mark: | [January 2026] |
+| ┕ [Rogue Knight]     | :heavy_check_mark: |                             |                    | [May 2026]     | Promo |
 
 [Rulebook]: https://modiphius.net/products/fallout-factions-core-rulebook
 [Rulebook PDF]: https://modiphius.net/products/fallout-factions-core-rulebook-pdf
 [Crew Folio]: https://modiphius.net/products/fallout-factions-crew-folio
 [Crew Folio PDF]: https://modiphius.net/products/fallout-factions-crew-folio-pdf
 [King of the Park]: https://modiphius.net/products/fallout-miniatures-king-of-the-park-limited-run
-[Reach Campaigns For Boston Crews]: https://files.elfsightcdn.com/d528e56f-0708-46dc-b0f6-17ea4ecf8183/4c5ffeac-71f4-476d-af7d-07a465045967/FF_Reach-Campaigns-for-Boston-Crews_003c.pdf
-[Reach Campaign Crew Roster Game Sheet]: https://files.elfsightcdn.com/d528e56f-0708-46dc-b0f6-17ea4ecf8183/21cf4ae1-7538-4745-811e-9064035016e9/FF_Reach_Crew-Roster_Game_Sheet_Form_Fillable.pdf
-[Reach Campaign Crew Roster Story Sheet]: https://files.elfsightcdn.com/d528e56f-0708-46dc-b0f6-17ea4ecf8183/c14e3a48-24e2-4230-a6d0-f7ef29cadbfa/FF_Reach_Crew-Roster_Story_Sheet_Form_Fillable.pdf
 [Rogue Knight]: https://modiphius.net/products/fallout-miniatures-the-rogue-knight
 
 ### Errata
@@ -2454,6 +2448,38 @@ The [RPG Bundle](https://web.archive.org/web/20220725164428/https://www.modiphiu
 [Super Mutants (v1.0)]: https://files.elfsightcdn.com/d528e56f-0708-46dc-b0f6-17ea4ecf8183/39759e62-765c-4a49-81f4-c507cc7a60c4/Super-Mutants-Get-You-By-List-V1-0.pdf
 [Wasteland Raiders (v1.0)]: https://files.elfsightcdn.com/d528e56f-0708-46dc-b0f6-17ea4ecf8183/348837a0-a761-4ffa-abee-5a4402a561ae/Wasteland-Raiders-Get-You-By-List-V1-0.pdf
 [Wastelanders (v1.0)]: https://files.elfsightcdn.com/d528e56f-0708-46dc-b0f6-17ea4ecf8183/3cff45f7-6f13-40d1-ad26-e563f14ddd1b/Wastelanders-Get-You-By-List-V1-0.pdf
+
+### Crew Roster
+
+Every faction has a ready-to-play 250 cap crew. Download one, print it and you're ready for your first game.
+
+| Item                                      | Purchased | Digital                                                 |     Downloaded     | Released        | Notes |
+| ----------------------------------------- | :-------: | ------------------------------------------------------- | :----------------: | --------------- | ----- |
+| Reach Campaigns For Boston Crews          |           | [Free :pdf:][Reach Campaigns For Boston Crews]          | :heavy_check_mark: | [November 2026] |
+| Reach Campaign Crew Roster Game Sheet     |           | [Free :pdf:][Reach Campaign Crew Roster Game Sheet]     | :heavy_check_mark: | March 2026      |
+| Reach Campaign Crew Roster Story Sheet    |           | [Free :pdf:][Reach Campaign Crew Roster Story Sheet]    | :heavy_check_mark: | March 2026      |
+| Sample Crew (Automatrons)                 |           | [Free :pdf:][Sample Crew (Automatrons)]                 | :heavy_check_mark: | December 2026   |
+| Sample Crew (Children of Atom)            |           | [Free :pdf:][Sample Crew (Children of Atom)]            | :heavy_check_mark: | December 2026   |
+| Sample Crew (Followers of the Winged One) |           | [Free :pdf:][Sample Crew (Followers of the Winged One)] | :heavy_check_mark: | December 2026   |
+| Sample Crew (Super Mutants)               |           | [Free :pdf:][Sample Crew (Super Mutants)]               | :heavy_check_mark: | December 2026   |
+| Sample Crew (Survivors)                   |           | [Free :pdf:][Sample Crew (Survivors)]                   | :heavy_check_mark: | December 2026   |
+| Sample Crew (The Gunners)                 |           | [Free :pdf:][Sample Crew (The Gunners)]                 | :heavy_check_mark: | December 2026   |
+| Sample Crew (Trappers)                    |           | [Free :pdf:][Sample Crew (Trappers)]                    | :heavy_check_mark: | December 2026   |
+| Sample Crew (Wasteland Raiders)           |           | [Free :pdf:][Sample Crew (Wasteland Raiders)]           | :heavy_check_mark: | December 2026   |
+| Sample Crew (Zetans)                      |           | [Free :pdf:][Sample Crew (Zetans)]                      | :heavy_check_mark: | December 2026   |
+
+[Reach Campaigns For Boston Crews]: https://files.elfsightcdn.com/d528e56f-0708-46dc-b0f6-17ea4ecf8183/4c5ffeac-71f4-476d-af7d-07a465045967/FF_Reach-Campaigns-for-Boston-Crews_003c.pdf
+[Reach Campaign Crew Roster Game Sheet]: https://files.elfsightcdn.com/d528e56f-0708-46dc-b0f6-17ea4ecf8183/21cf4ae1-7538-4745-811e-9064035016e9/FF_Reach_Crew-Roster_Game_Sheet_Form_Fillable.pdf
+[Reach Campaign Crew Roster Story Sheet]: https://files.elfsightcdn.com/d528e56f-0708-46dc-b0f6-17ea4ecf8183/c14e3a48-24e2-4230-a6d0-f7ef29cadbfa/FF_Reach_Crew-Roster_Story_Sheet_Form_Fillable.pdf
+[Sample Crew (Automatrons)]: https://fallout.maloric.com/api/images/6b1ff31d8e8930d3eee49aa3
+[Sample Crew (Children of Atom)]: https://fallout.maloric.com/api/images/6b1ff31e8e8930d3eee49aa8
+[Sample Crew (Followers of the Winged One)]: https://fallout.maloric.com/api/images/6b1ff31e8e8930d3eee49aaa
+[Sample Crew (Super Mutants)]: https://fallout.maloric.com/api/images/6b1ff31f8e8930d3eee49aac
+[Sample Crew (Survivors)]: https://fallout.maloric.com/api/images/6b1ff31f8e8930d3eee49aaf
+[Sample Crew (The Gunners)]: https://fallout.maloric.com/api/images/6b1ff3208e8930d3eee49ab5
+[Sample Crew (Trappers)]: https://fallout.maloric.com/api/images/6b1ff3238e8930d3eee49ac7
+[Sample Crew (Wasteland Raiders)]: https://fallout.maloric.com/api/images/6b1ff3238e8930d3eee49ac9
+[Sample Crew (Zetans)]: https://fallout.maloric.com/api/images/6b1ff3248e8930d3eee49acc
 
 ### Organized Play Kit
 
@@ -2533,8 +2559,14 @@ The [RPG Bundle](https://web.archive.org/web/20220725164428/https://www.modiphiu
 | Item                                                 | Purchased | Digital                                                            |     Downloaded     | Released      | Notes |
 | ---------------------------------------------------- | :-------: | ------------------------------------------------------------------ | :----------------: | ------------- | ----- |
 | Control Campaign Crew Roster (Battle for Nuka-World) |           | [Free :pdf:][Control Campaign Crew Roster (Battle for Nuka-World)] | :heavy_check_mark: | December 2023 |
+| Sample Crew (The Disciples)                          |           | [Free :pdf:][Sample Crew (The Disciples)]                          | :heavy_check_mark: | December 2026 |
+| Sample Crew (The Operators)                          |           | [Free :pdf:][Sample Crew (The Operators)]                          | :heavy_check_mark: | December 2026 |
+| Sample Crew (The Pack)                               |           | [Free :pdf:][Sample Crew (The Pack)]                               | :heavy_check_mark: | December 2026 |
 
 [Control Campaign Crew Roster (Battle for Nuka-World)]: https://files.elfsightcdn.com/d528e56f-0708-46dc-b0f6-17ea4ecf8183/68614e5b-0be1-45d8-bf54-30883e58d1fd/FFNW_Crew-Roster.pdf
+[Sample Crew (The Disciples)]: https://fallout.maloric.com/api/images/6b1ff3208e8930d3eee49ab2
+[Sample Crew (The Operators)]: https://fallout.maloric.com/api/images/6b1ff3228e8930d3eee49abe
+[Sample Crew (The Pack)]: https://fallout.maloric.com/api/images/6b1ff3228e8930d3eee49ac1
 
 ## Battle for Boston
 
@@ -2595,15 +2627,23 @@ The [Battle for Boston Complete Bundle](https://modiphius.net/products/fallout-f
 
 ### Crew Roster
 
-| Item                                                         | Purchased | Digital                                                                    |     Downloaded     | Released   | Notes |
-| ------------------------------------------------------------ | :-------: | -------------------------------------------------------------------------- | :----------------: | ---------- | ----- |
-| Battle for Boston Crew Roster Quick Reference                |           | [Free :pdf:][Battle for Boston Crew Roster Quick Reference]                | :heavy_check_mark: | March 2026 |
-| Control Campaign Crew Roster Game Sheet (Battle for Boston)  |           | [Free :pdf:][Control Campaign Crew Roster Game Sheet (Battle for Boston)]  | :heavy_check_mark: | March 2026 |
-| Control Campaign Crew Roster Story Sheet (Battle for Boston) |           | [Free :pdf:][Control Campaign Crew Roster Story Sheet (Battle for Boston)] | :heavy_check_mark: | March 2023 |
+| Item                                                         | Purchased | Digital                                                                    |     Downloaded     | Released      | Notes |
+| ------------------------------------------------------------ | :-------: | -------------------------------------------------------------------------- | :----------------: | ------------- | ----- |
+| Battle for Boston Crew Roster Quick Reference                |           | [Free :pdf:][Battle for Boston Crew Roster Quick Reference]                | :heavy_check_mark: | March 2026    |
+| Control Campaign Crew Roster Game Sheet (Battle for Boston)  |           | [Free :pdf:][Control Campaign Crew Roster Game Sheet (Battle for Boston)]  | :heavy_check_mark: | March 2026    |
+| Control Campaign Crew Roster Story Sheet (Battle for Boston) |           | [Free :pdf:][Control Campaign Crew Roster Story Sheet (Battle for Boston)] | :heavy_check_mark: | March 2023    |
+| Sample Crew (Brotherhood of Steel)                           |           | [Free :pdf:][Sample Crew (Brotherhood of Steel)]                           | :heavy_check_mark: | December 2026 |
+| Sample Crew (The Institute)                                  |           | [Free :pdf:][Sample Crew (The Institute)]                                  | :heavy_check_mark: | December 2026 |
+| Sample Crew (The Minutemen)                                  |           | [Free :pdf:][Sample Crew (The Minutemen)]                                  | :heavy_check_mark: | December 2026 |
+| Sample Crew (The Railroad)                                   |           | [Free :pdf:][Sample Crew (The Railroad)]                                   | :heavy_check_mark: | December 2026 |
 
 [Battle for Boston Crew Roster Quick Reference]: https://files.elfsightcdn.com/d528e56f-0708-46dc-b0f6-17ea4ecf8183/1c831873-72ce-49a8-ae77-f2efa91ed391/FFBB_Crew-Roster_Reference-Sheet_jm.pdf
 [Control Campaign Crew Roster Game Sheet (Battle for Boston)]: https://files.elfsightcdn.com/d528e56f-0708-46dc-b0f6-17ea4ecf8183/92ce88eb-b507-4ec8-b8bf-1df27503a9d6/FF_Boston_Blank_Crew_Roster_Game_Sheet_Form_Fillable.pdf
 [Control Campaign Crew Roster Story Sheet (Battle for Boston)]: https://files.elfsightcdn.com/d528e56f-0708-46dc-b0f6-17ea4ecf8183/7056dd55-7ff1-48c1-ab54-d51a445a8af6/FF_Boston_Blank_Crew_Roster_Story_Sheet_Form_Fillable.pdf
+[Sample Crew (Brotherhood of Steel)]: https://fallout.maloric.com/api/images/6b1ff31d8e8930d3eee49aa5
+[Sample Crew (The Institute)]: https://fallout.maloric.com/api/images/6b1ff3218e8930d3eee49ab8
+[Sample Crew (The Minutemen)]: https://fallout.maloric.com/api/images/6b1ff3218e8930d3eee49abb
+[Sample Crew (The Railroad)]: https://fallout.maloric.com/api/images/6b1ff3238e8930d3eee49ac4
 
 ## Battle for Hoover Dam
 
