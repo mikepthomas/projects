@@ -2,7 +2,7 @@
 title: Single Board Computers
 heading: Single Board Computers and Microcontrollers
 date: 2023-06-26
-lastmod: 2026-10-24T11:31:32.083Z
+lastmod: 2026-12-19T11:41:47.074Z
 author: Mike Thomas
 description: This page lists all of the single board computers I own and is mainly for me to keep track of what I have and what I am currently using it for.
 preview: /assets/blog/single-board-computers/single-board-computers-hero.jpg
@@ -58,6 +58,27 @@ This page was created mainly for me to keep track of all of the 3D printer contr
 | Arduino Nano (Mini USB) |                                                                     | Blink Sketch                                              | Sealed in original packaging                                        |
 | Arduino Nano (Mini USB) | [My Modular Journey Tuna](https://github.com/MyModularJourney/Tuna) | [Tune-O-Matic](https://github.com/josbouten/Tune-O-Matic) |
 | Arduino Uno             | Breadboard Case                                                     | [Klipper Firmware](printer-klipper-firmware#arduino-uno)  | With [Arduino CNC Shield](https://all3dp.com/2/arduino-cnc-shield/) |
+
+# Attiny85
+
+## Branded
+
+| Item                                 | Case | Flashed with | Notes                                                                                                                                                                                            |
+| ------------------------------------ | ---- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Digispark Kickstarter Edition (rev2) |      |              | With [DigiShield Breakout, SMT, Proto PCBs & RGB, I2C Expander, LCD Breakout Kits](https://www.kickstarter.com/projects/digistump/digispark-the-tiny-arduino-enabled-usb-dev-board/posts/289122) |
+| Digispark Kickstarter Edition (rev2) |      |              | With [DigiShield Breakout, SMT, Proto PCBs & RGB, Infrared, Motor Driver Kits](https://www.kickstarter.com/projects/digistump/digispark-the-tiny-arduino-enabled-usb-dev-board/posts/289122)     |
+| Digispark Kickstarter Edition (rev2) |      |              | With [DigiShield Breakout, SMT, Proto PCBs & RGB, Infrared, Motor Driver Kits](https://www.kickstarter.com/projects/digistump/digispark-the-tiny-arduino-enabled-usb-dev-board/posts/289122)     |
+
+## Generic
+
+| Item     | Case                                                            | Flashed with                                                                                                 | Notes             |
+| -------- | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ----------------- |
+| Attiny85 | [Wifi Arduino 85](https://github.com/armtronix/Wifi-Arduino-85) | [Wifi-Arduino-85-Switch-Attiny85](https://github.com/mikepthomas/Wifi-Arduino-85/tree/master/Arduino%20Code) | armtronix-relay-1 |
+| Attiny85 | [Wifi Arduino 85](https://github.com/armtronix/Wifi-Arduino-85) | [Wifi-Arduino-85-Switch-Attiny85](https://github.com/mikepthomas/Wifi-Arduino-85/tree/master/Arduino%20Code) | armtronix-relay-2 |
+| Attiny85 | [Wifi Arduino 85](https://github.com/armtronix/Wifi-Arduino-85) | [Wifi-Arduino-85-Switch-Attiny85](https://github.com/mikepthomas/Wifi-Arduino-85/tree/master/Arduino%20Code) | armtronix-relay-3 |
+| Attiny85 | [Wifi Arduino 85](https://github.com/armtronix/Wifi-Arduino-85) | [Wifi-Arduino-85-Switch-Attiny85](https://github.com/mikepthomas/Wifi-Arduino-85/tree/master/Arduino%20Code) | armtronix-relay-4 |
+| Attiny85 | Digispark Micro Development Board                               | [Wifi-Arduino-85-Switch-Attiny85](https://github.com/mikepthomas/Wifi-Arduino-85/tree/master/Arduino%20Code) |
+| Attiny85 | Digispark USB Development Board                                 |                                                                                                              |
 
 # BBC
 
