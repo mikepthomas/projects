@@ -169,7 +169,7 @@ promoted: true
 | --------------------------------------------------------------------- | -------: | ------------------ | ----: | -----: | -----: | --------------------: | :----------------: | -------------------------------------------------------------------------------------------------------- |
 | Wheels                                                                |        4 | Plastic/Rubber     |       |   85mm |        |   £7.35 (4 Piece set) |                    | Diameter of the wheels is too small so I had to add 12mm wheel spacers to make enough space for steering |
 | Pin                                                                   |        4 | Stainless Steel    |       | 2x10mm |        | £4.81 (160 Piece set) |                    |
-| [Nyloc Wheel Nut](https://www.aliexpress.com/item/32754067911.html)   |        4 | Stainless Steel    |       |     M4 |        |     Included in above |                    |
+| Nyloc Wheel Nut                                                       |        4 | Stainless Steel    |       |     M4 |        |     Included in above |                    |
 | Body Clips                                                            |        6 | Stainless Steel    |       |        |        |     Included in above |                    |
 | [Battery Holder](https://www.thingiverse.com/thing:319090/files)      |        1 | [Ziro PLA (Black)] | 2h47m |  9.37m | 27.94g |                 £0.45 | :heavy_check_mark: |
 | [Front Bumper Damper](https://www.thingiverse.com/thing:377994/files) |        1 | [Ziro TPU (Black)] |   40m |  1.75m |  5.22g |                 £0.11 | :heavy_check_mark: |
