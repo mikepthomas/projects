@@ -63,22 +63,24 @@ This page was created mainly for me to keep track of all of the 3D printer contr
 
 ## Branded
 
-| Item                                 | Case | Flashed with | Notes                                                                                                                                                                                            |
-| ------------------------------------ | ---- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Digispark Kickstarter Edition (rev2) |      |              | With [DigiShield Breakout, SMT, Proto PCBs & RGB, I2C Expander, LCD Breakout Kits](https://www.kickstarter.com/projects/digistump/digispark-the-tiny-arduino-enabled-usb-dev-board/posts/289122) |
-| Digispark Kickstarter Edition (rev2) |      |              | With [DigiShield Breakout, SMT, Proto PCBs & RGB, Infrared, Motor Driver Kits](https://www.kickstarter.com/projects/digistump/digispark-the-tiny-arduino-enabled-usb-dev-board/posts/289122)     |
-| Digispark Kickstarter Edition (rev2) |      |              | With [DigiShield Breakout, SMT, Proto PCBs & RGB, Infrared, Motor Driver Kits](https://www.kickstarter.com/projects/digistump/digispark-the-tiny-arduino-enabled-usb-dev-board/posts/289122)     |
+| Item                                                   | Case | Flashed with | Notes                                                                                                       |
+| ------------------------------------------------------ | ---- | ------------ | ----------------------------------------------------------------------------------------------------------- |
+| Digistump Digispark Kickstarter Special Edition (rev2) |      |              | With [DigiShield 2x Breakout, 2x Proto, SMT PCBs & RGB, I2C Expander, LCD Breakout Kits][Digispark Shields] |
+| Digistump Digispark Kickstarter Special Edition (rev2) |      |              | With [DigiShield 2x Breakout, 2x Proto, SMT PCBs & RGB, Infrared, Motor Driver Kits][Digispark Shields]     |
+| Digistump Digispark Kickstarter Special Edition (rev2) |      |              | With [DigiShield 2x Breakout, 2x Proto, SMT PCBs & RGB, Infrared, Motor Driver Kits][Digispark Shields]     |
+
+[Digispark Shields]: https://www.kickstarter.com/projects/digistump/digispark-the-tiny-arduino-enabled-usb-dev-board/posts/289122
 
 ## Generic
 
-| Item     | Case                                                            | Flashed with                                                                                                 | Notes             |
-| -------- | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ----------------- |
-| Attiny85 | [Wifi Arduino 85](https://github.com/armtronix/Wifi-Arduino-85) | [Wifi-Arduino-85-Switch-Attiny85](https://github.com/mikepthomas/Wifi-Arduino-85/tree/master/Arduino%20Code) | armtronix-relay-1 |
-| Attiny85 | [Wifi Arduino 85](https://github.com/armtronix/Wifi-Arduino-85) | [Wifi-Arduino-85-Switch-Attiny85](https://github.com/mikepthomas/Wifi-Arduino-85/tree/master/Arduino%20Code) | armtronix-relay-2 |
-| Attiny85 | [Wifi Arduino 85](https://github.com/armtronix/Wifi-Arduino-85) | [Wifi-Arduino-85-Switch-Attiny85](https://github.com/mikepthomas/Wifi-Arduino-85/tree/master/Arduino%20Code) | armtronix-relay-3 |
-| Attiny85 | [Wifi Arduino 85](https://github.com/armtronix/Wifi-Arduino-85) | [Wifi-Arduino-85-Switch-Attiny85](https://github.com/mikepthomas/Wifi-Arduino-85/tree/master/Arduino%20Code) | armtronix-relay-4 |
-| Attiny85 | Digispark Micro Development Board                               | [Wifi-Arduino-85-Switch-Attiny85](https://github.com/mikepthomas/Wifi-Arduino-85/tree/master/Arduino%20Code) |
-| Attiny85 | Digispark USB Development Board                                 |                                                                                                              |
+| Item             | Case                                                            | Flashed with                                                                                                 | Notes                                        |
+| ---------------- | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | -------------------------------------------- |
+| Attiny85         | [Wifi Arduino 85](https://github.com/armtronix/Wifi-Arduino-85) | [Wifi-Arduino-85-Switch-Attiny85](https://github.com/mikepthomas/Wifi-Arduino-85/tree/master/Arduino%20Code) | armtronix-relay-1                            |
+| Attiny85         | [Wifi Arduino 85](https://github.com/armtronix/Wifi-Arduino-85) | [Wifi-Arduino-85-Switch-Attiny85](https://github.com/mikepthomas/Wifi-Arduino-85/tree/master/Arduino%20Code) | armtronix-relay-2                            |
+| Attiny85         | [Wifi Arduino 85](https://github.com/armtronix/Wifi-Arduino-85) | [Wifi-Arduino-85-Switch-Attiny85](https://github.com/mikepthomas/Wifi-Arduino-85/tree/master/Arduino%20Code) | armtronix-relay-3                            |
+| Attiny85         | [Wifi Arduino 85](https://github.com/armtronix/Wifi-Arduino-85) | [Wifi-Arduino-85-Switch-Attiny85](https://github.com/mikepthomas/Wifi-Arduino-85/tree/master/Arduino%20Code) | armtronix-relay-4                            |
+| Attiny85         | Digispark Micro Development Board                               | [Wifi-Arduino-85-Switch-Attiny85](https://github.com/mikepthomas/Wifi-Arduino-85/tree/master/Arduino%20Code) |
+| Digispark (rev3) |                                                                 |                                                                                                              | With [DigiShield SMT PCB][Digispark Shields] |
 
 # BBC
 
