@@ -4,7 +4,7 @@ title: |
 heading: |
   Fallout: Wasteland Warfare and Fallout Factions
 date: 2025-09-29T22:27:55.601Z
-lastmod: 2026-12-18T19:24:46.188Z
+lastmod: 2026-12-24T15:27:18.346Z
 author: Mike Thomas
 description: |
   3D Printing parts to enhance the game Fallout: Wasteland Warfare and Fallout Factions by Modiphius
@@ -523,10 +523,10 @@ The [Scenic Bundle](https://modiphius.net/products/fallout-wasteland-warfare-sce
 
 | Item                     |     Purchased      | Digital                        |     Downloaded     | Released    | Notes                                                        |
 | ------------------------ | :----------------: | ------------------------------ | :----------------: | ----------- | ------------------------------------------------------------ |
-| [Boston Searchables]     |        :x:         | [Buy :zip:][Streets of Boston] | :heavy_check_mark: | August 2019 | `Safe` & `Deskside Cabinet` in the [Vault-Tec Office Bundle] |
-| [Boston Street Scatter]  |        :x:         | [Buy :zip:][Streets of Boston] | :heavy_check_mark: | August 2019 |
+| [Boston Searchables]     | :heavy_check_mark: | [Buy :zip:][Streets of Boston] | :heavy_check_mark: | August 2019 | `Safe` & `Deskside Cabinet` in the [Vault-Tec Office Bundle] |
+| [Boston Street Scatter]  | :heavy_check_mark: | [Buy :zip:][Streets of Boston] | :heavy_check_mark: | August 2019 |
 | [Cases and Crates]       | :heavy_check_mark: | [Buy :zip:][Streets of Boston] | :heavy_check_mark: | August 2019 |
-| [Nuka Cola Machines]     |        :x:         | [Buy :zip:][Streets of Boston] | :heavy_check_mark: | April 2019  | [Scenic Set Cards :pdf:]                                     |
+| [Nuka Cola Machines]     | :heavy_check_mark: | [Buy :zip:][Streets of Boston] | :heavy_check_mark: | April 2019  | [Scenic Set Cards :pdf:]                                     |
 | [Radioactive Containers] | :heavy_check_mark: | [Buy :zip:][Streets of Boston] | :heavy_check_mark: | April 2019  | [Scenic Set Cards :pdf:]                                     |
 
 [Boston Searchables]: https://modiphius.net/products/fallout-wasteland-warfare-boston-searchables
@@ -1517,11 +1517,11 @@ Wave 9 introduces 3 new sub-factions of the `Raiders`, `The Disciples`, `The Ope
 
 ### Creatures
 
-| Item                       | Purchased | Digital | Downloaded | Released        | Notes |
-| -------------------------- | :-------: | ------- | :--------: | --------------- | ----- |
-| [Creatures: Gatorclaw]     |    :x:    |         |            | [March 2024]    |
-| [Creatures: Nukalurks]     |    :x:    |         |            | [February 2024] |
-| [Creatures: Nukalurk King] |    :x:    |         |            | [February 2024] |
+| Item                       |     Purchased      | Digital | Downloaded | Released        | Notes |
+| -------------------------- | :----------------: | ------- | :--------: | --------------- | ----- |
+| [Creatures: Gatorclaw]     | :heavy_check_mark: |         |            | [March 2024]    |
+| [Creatures: Nukalurks]     |        :x:         |         |            | [February 2024] |
+| [Creatures: Nukalurk King] |        :x:         |         |            | [February 2024] |
 
 [Creatures: Gatorclaw]: https://modiphius.net/products/fallout-wasteland-warfare-creatures-gatorclaw
 [Creatures: Nukalurks]: https://modiphius.net/products/fallout-wasteland-warfare-creatures-nukalurks
