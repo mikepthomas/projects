@@ -28,7 +28,25 @@ const nextConfig = {
     unoptimized: true,
   },
 
+  /**
+   * The agentRules option controls whether next dev creates
+   * and updates version-matched documentation instructions for AI coding agents.
+   * It is enabled by default.
+   *
+   * @see https://nextjs.org/docs/app/api-reference/config/next-config-js/agentRules
+   */
+  agentRules: false,
+
   experimental: {
+    /**
+     * The experimental.agentUpgrade option selects the default policy for
+     * next upgrade --agent and controls upgrade reminders during next dev and next build.
+     * It uses the security policy by default.
+     *
+     * @see https://nextjs.org/docs/app/api-reference/config/next-config-js/agentUpgrade
+     */
+    agentUpgrade: false,
+
     /**
      * Increase largePageDataBytes to fix warning when building.
      * Most of my pages contain a lot of tables that compress down well.
