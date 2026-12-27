@@ -119,14 +119,14 @@ Regular acrylic paints have `White` lids and belong in a [Flexible Colour Triad]
 
 ## Deep Greens
 
-|                            Colour                            | Shade            | GameMaster      | Grinning Gargoyle | Warpaints                      | Warpaints Fanatic            | Warpaints Air |      Received      |
-| :----------------------------------------------------------: | ---------------- | --------------- | ----------------- | ------------------------------ | ---------------------------- | ------------- | :----------------: |
-| ![#85BF73 {20x20}](https://placehold.co/1/85BF73/85BF73.png) | Very Light Green | Toxic Toad      |                   | Kraken Skin                    | Ferocious Green              | Feral Green   |        :x:         |
-| ![#5DA04E {20x20}](https://placehold.co/1/5DA04E/5DA04E.png) | Light Green      |                 |                   |                                | Wild Green                   |               |        :x:         |
-| ![#4B8A41 {20x20}](https://placehold.co/1/4B8A41/4B8A41.png) | Green            |                 |                   | Goblin Green                   | Eternal Hunt                 | Goblin Green  |        :x:         |
-| ![#2F6B34 {20x20}](https://placehold.co/1/2F6B34/2F6B34.png) | Strong Green     | Elven Green     | Greenskin         | Greenskin                      | :heavy_check_mark: Greenskin | Greenskin     | :heavy_check_mark: |
-| ![#315D43 {20x20}](https://placehold.co/1/315D43/315D43.png) | Deep Green       |                 |                   |                                | Guardian Green               | Savage Green  |        :x:         |
-| ![#233C2B {20x20}](https://placehold.co/1/233C2B/233C2B.png) | Very Dark Green  | Malachite Green | Angel Green       | :heavy_check_mark: Angel Green | Angel Green                  | Angel Green   | :heavy_check_mark: |
+|                            Colour                            | Shade            | GameMaster      | Grinning Gargoyle               | Warpaints                      | Warpaints Fanatic            | Warpaints Air |      Received      |
+| :----------------------------------------------------------: | ---------------- | --------------- | ------------------------------- | ------------------------------ | ---------------------------- | ------------- | :----------------: |
+| ![#85BF73 {20x20}](https://placehold.co/1/85BF73/85BF73.png) | Very Light Green | Toxic Toad      |                                 | Kraken Skin                    | Ferocious Green              | Feral Green   |        :x:         |
+| ![#5DA04E {20x20}](https://placehold.co/1/5DA04E/5DA04E.png) | Light Green      |                 |                                 |                                | Wild Green                   |               |        :x:         |
+| ![#4B8A41 {20x20}](https://placehold.co/1/4B8A41/4B8A41.png) | Green            |                 | :heavy_check_mark: Goblin Green | Goblin Green                   | Eternal Hunt                 | Goblin Green  | :heavy_check_mark: |
+| ![#2F6B34 {20x20}](https://placehold.co/1/2F6B34/2F6B34.png) | Strong Green     | Elven Green     | Greenskin                       | Greenskin                      | :heavy_check_mark: Greenskin | Greenskin     | :heavy_check_mark: |
+| ![#315D43 {20x20}](https://placehold.co/1/315D43/315D43.png) | Deep Green       |                 |                                 |                                | Guardian Green               | Savage Green  |        :x:         |
+| ![#233C2B {20x20}](https://placehold.co/1/233C2B/233C2B.png) | Very Dark Green  | Malachite Green | Angel Green                     | :heavy_check_mark: Angel Green | Angel Green                  | Angel Green   | :heavy_check_mark: |
 
 ## Vibrant Greens
 
