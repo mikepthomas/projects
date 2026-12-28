@@ -44,7 +44,7 @@ I wanted something that I could connect up to a computer via USB to use software
 To test eurorack modules, I initally built them up on a breadboard, powered by 2 9V Batteries.
 However, I have recently purchased the [Erica Synths EDU DIY Labor Full Kit](#edu-diy-labor) that I will use to power and test the modules going forward.
 
-[Moritz Klein's Breadboard Basics Video](https://www.youtube-nocookie.com/embed/XpMZoR3fgd0?si=k-qhaluHhLYVeLpG)
+[Moritz Klein's Breadboard Basics Video](https://www.youtube-nocookie.com/embed/XpMZoR3fgd0)
 
 > Videos © 2021 [Moritz Klein](https://www.youtube.com/@MoritzKlein0)
 
@@ -57,6 +57,18 @@ However, I have recently purchased the [Erica Synths EDU DIY Labor Full Kit](#ed
 | Breadboard                 |        1 |        1 |
 | Digital Multimeter         |        1 |        1 |
 | Solid Core Wire Jumper Kit |        1 |        2 |
+
+### Breadboard Buddies
+
+[Breadboard Buddy Build Guides](https://www.youtube-nocookie.com/embed/videoseries?list=PLsz9fYf_fWuWbwqpgm_znIR5AWygE0f3x)
+
+> Videos © 2023 [Hack Modular](https://www.youtube.com/@hackmodular)
+
+| Item                                  | Quantity | Received | Notes |
+| ------------------------------------- | -------: | -------: | ----- |
+| [Hack Modular Breadboard Buddies Kit] |        3 |        3 |
+
+[Hack Modular Breadboard Buddies Kit]: https://www.thonk.co.uk/shop/hack-modular-breadboard-buddies
 
 ## Prototyping
 
@@ -267,7 +279,10 @@ Many of the parts sourced are used in the Erica Synths EDU DIY series. `Quantity
 
 ## Oscilloscope
 
-I also plan on building a cheap DIY Oscilloscope kit into a [3D printed Eurorack Module][Oscilloscope Module]. I did not want to spend a lot of money on a decent oscilloscope, I just need one "good enough" to help with visualising waveforms and to get an idea of what output a module is producing.
+### DSO138 Oscilloscope Kit
+
+I also plan on building a cheap DIY Oscilloscope kit into a [3D printed Eurorack Module][Oscilloscope Module].
+I did not want to spend a lot of money on a decent oscilloscope, I just need one "good enough" to help with visualising waveforms and to get an idea of what output a module is producing.
 
 [Oscilloscope Module]: https://www.thingiverse.com/thing:3631288/files
 
@@ -287,6 +302,22 @@ I also plan on building a cheap DIY Oscilloscope kit into a [3D printed Eurorack
 | [Spacers][Oscilloscope Module] |        4 | [PolyLite PLA Pro (Black)] |      |      |        |      |   :x:   |
 | [Button][Oscilloscope Module]  |        4 | [PolyLite PLA Pro (Black)] |      |      |        |      |   :x:   |
 | [Panel][Oscilloscope Module]   |        1 | [PolyLite PLA Pro (Black)] |      |      |        |      |   :x:   |
+
+### Zoyi ZT-706S
+
+I purchased this after finding about [OpenOSC](https://github.com/bve/OpenOSC) Open Source Firmware for the Zoyi `ZT-703S` and `ZT-706S` from Adrian's Digital Basement:
+
+[New open source firmware for the Zoyi ZT-703S is amazing! Video](https://www.youtube-nocookie.com/embed/gU0FGii4Mjo)
+
+> Videos © 2026 [Adrian's Digital Basement 2](https://www.youtube.com/@adriansdigitalbasement2)
+
+| Item                        | Quantity | Received | Notes |
+| --------------------------- | -------: | -------: | ----- |
+| [Zoyi ZT-706S Oscilloscope] |        1 |        1 |
+| [LeafAudio Eurorack Probe]  |        1 |        1 |
+
+[Zoyi ZT-706S Oscilloscope]: https://zoyi.co.uk/63-56-zoyi-zt-706s-handheld-oscilloscope-multimeter-50mhz.html
+[LeafAudio Eurorack Probe]: https://www.thonk.co.uk/shop/leafaudio-eurorack-probe/
 
 # Erica Synths
 
@@ -483,7 +514,7 @@ The order of the modules are as follows:
 - 8 HP [Envelope Generator (EG)](#envelope-generator-eg)
 - 8 HP [Output Mixer](#output-mixer)
 
-![Modular Grid EDU DIY System](https://cdn.modulargrid.net/img/racks/modulargrid_2941317.jpg 'mki x es.EDU DIY System layout on Modular Grid')
+![Modular Grid EDU DIY System](/assets/blog/eurorack-modular-synth/modulargrid/modulargrid_2941317.jpg 'mki x es.EDU DIY System layout on Modular Grid')
 
 Kit contains the `Quantity` needed for building 1 unit, except the parts for the [optional +5V Power Supply](#optional-5v-power-supply). I have purchased 2 kits.
 
@@ -1257,7 +1288,7 @@ Row 2
 - 12 HP [Output Mixer 2](#output-mixer-2)
 - 8 HP [Compressor](#compressor)
 
-![Modular Grid EDU DIY Drum System](https://cdn.modulargrid.net/img/racks/modulargrid_3090507.jpg 'EDU DIY Drum System layout on Modular Grid')
+![Modular Grid KONSTRUKT-8 // EDU DIY Drum System](/assets/blog/eurorack-modular-synth/modulargrid/modulargrid_3090507.jpg 'KONSTRUKT-8 // EDU DIY Drum System layout on Modular Grid')
 
 ### Kick Drum
 
@@ -2594,7 +2625,7 @@ As I currently do not own the case for the [EDU DIY Drum System](#konstrukt-8--e
 - 8 HP [Compressor](#compressor)
 - 16 HP [FM Drum](#fm-drum)
 
-![Modular Grid EDU DIY Drums and Effects](https://cdn.modulargrid.net/img/racks/modulargrid_2941319.jpg 'mki x es.EDU Drums and Effects layout on Modular Grid')
+![Modular Grid EDU DIY Drums and Effects](/assets/blog/eurorack-modular-synth/modulargrid/modulargrid_2941319.jpg 'mki x es.EDU Drums and Effects layout on Modular Grid')
 
 Once I have fully assembled the modules for both the [mki x es.EDU DIY System](#mki-x-esedu-diy-system) and [KONSTRUKT-8 // EDU DIY Drum System](#konstrukt-8--edu-diy-drum-system) I plan to re-arrange the modules to connect to the ports on the back of the Keystep Pro:
 
@@ -2688,7 +2719,7 @@ I have seen a 3D Printed Eurorack case that I would like to make called [The SP1
 
 I have purchased a [Behringer Eurorack Go](https://www.behringer.com/en/products/0720-AAA) case to consolidate all of the EDU DIY Modules from the 2 [mki x es.EDU DIY System](#mki-x-esedu-diy-system)s and [KONSTRUKT-8 // EDU DIY Drum System](#konstrukt-8--edu-diy-drum-system) into one place:
 
-![Modular Grid Eurorack Go](https://cdn.modulargrid.net/img/racks/modulargrid_3026652.jpg 'EDU DIY Modules in Eurorack Go Case')
+![Modular Grid Eurorack Go](/assets/blog/eurorack-modular-synth/modulargrid/modulargrid_3026652.jpg 'EDU DIY Modules in Eurorack Go Case')
 
 [Filament]: #
 [PolyLite PLA Pro (Black)]: printer-filament#polylite-pla-pro-black
