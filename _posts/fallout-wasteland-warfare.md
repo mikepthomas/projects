@@ -4,7 +4,7 @@ title: |
 heading: |
   Fallout: Wasteland Warfare and Fallout Factions
 date: 2025-09-29T22:27:55.601Z
-lastmod: 2026-12-24T15:27:18.346Z
+lastmod: 2026-12-31T11:43:43.497Z
 author: Mike Thomas
 description: |
   3D Printing parts to enhance the game Fallout: Wasteland Warfare and Fallout Factions by Modiphius
@@ -1521,7 +1521,7 @@ Wave 9 introduces 3 new sub-factions of the `Raiders`, `The Disciples`, `The Ope
 | -------------------------- | :----------------: | ------- | :--------: | --------------- | ----- |
 | [Creatures: Gatorclaw]     | :heavy_check_mark: |         |            | [March 2024]    |
 | [Creatures: Nukalurks]     |        :x:         |         |            | [February 2024] |
-| [Creatures: Nukalurk King] |        :x:         |         |            | [February 2024] |
+| [Creatures: Nukalurk King] | :heavy_check_mark: |         |            | [February 2024] |
 
 [Creatures: Gatorclaw]: https://modiphius.net/products/fallout-wasteland-warfare-creatures-gatorclaw
 [Creatures: Nukalurks]: https://modiphius.net/products/fallout-wasteland-warfare-creatures-nukalurks
